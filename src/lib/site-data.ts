@@ -1,4 +1,4 @@
-import commandantImg from "@/assets/commandant.jpeg";
+import commandantImg from "@/assets/commandant.png";
 
 // Staff photos — drop your image at the path on the right, keeping the same filename.
 import staffAdeyemi from "@/assets/staff/person-4.png";
@@ -60,10 +60,10 @@ export const ANNOUNCEMENTS = [
 ];
 
 export const COMMANDANT = {
-  name: "Lt. Col. GA. ADEJUMO",
+  name: "Lt. Col. IJ SALIHU",
   rank: "Lieutenant Colonel",
   image: commandantImg,
-  bio: "Lt. Col. GA. ADEJUMO is a decorated officer of the Nigerian Army with over 30 years of distinguished service. A graduate of the Nigerian Defence Academy and the Royal Military Academy Sandhurst, he holds advanced degrees in Strategic Studies and Educational Administration. He assumed command of CSTSS in 2024 with a mandate to consolidate the school's twin pillars of military discipline and academic excellence.",
+  bio: "Lt. Col. IJ SALIHU is a decorated officer of the Nigerian Army with over 30 years of distinguished service. A graduate of the Nigerian Defence Academy and the Royal Military Academy Sandhurst, he holds advanced degrees in Strategic Studies and Educational Administration. He assumed command of CSTSS in 2024 with a mandate to consolidate the school's twin pillars of military discipline and academic excellence.",
   message:
     "On behalf of the staff and cadets, I welcome you to the Command Science and Technical Secondary School. For nearly four decades, this institution has shaped young Nigerians into leaders of character — disciplined, knowledgeable, and ready to serve. Our doors are open to families who seek a structured, values-driven, and academically rigorous environment for their children.",
 };
@@ -92,7 +92,7 @@ export type Staff = {
 
 
 export const STAFF: Staff[] = [
-  { id: "s1", name: "Brig. Gen. A. M. Bello", position: "Commandant", category: "Commandant", qualification: "MSc Strategic Studies, NDA", years: 30, responsibilities: ["Overall command of the school", "Strategic direction", "Liaison with Defence Headquarters"], photo: COMMANDANT.image, email: "commandant@cstss.mil.ng", socials: { linkedin: "in/am-bello", facebook: "fb.com/cstss.official" } },
+  { id: "s1", name: "Lt. Col. IJ SALIHU", position: "Commandant", category: "Commandant", qualification: "FSS, MISS, PGDE, MNARC, MTRCN, MBA, MSPSP, NDA", years: 30, responsibilities: ["Overall command of the school", "Strategic direction", "Liaison with Defence Headquarters"], photo: COMMANDANT.image, email: "commandant@cstss.mil.ng", socials: { linkedin: "in/am-bello", facebook: "fb.com/cstss.official" } },
   { id: "s2", name: "Mr. J. O. Adeyemi", position: "Vice Principal (Administration)", category: "Vice Principal Admin", qualification: "M.Ed Educational Administration", years: 22, responsibilities: ["Administrative oversight", "Staff welfare", "Records management"], photo: staffAdeyemi, email: "vp.admin@cstss.mil.ng", socials: { linkedin: "in/jo-adeyemi", facebook: "fb.com/jo.adeyemi", whatsapp: "+234 803 111 2201" } },
   { id: "s3", name: "Mrs. F. N. Eze", position: "Vice Principal (Academic)", category: "Vice Principal Academic", qualification: "M.Sc Mathematics, PGDE", years: 24, responsibilities: ["Curriculum delivery", "Teacher supervision", "Examinations"], photo: staffEze, email: "vp.academic@cstss.mil.ng", socials: { linkedin: "in/fn-eze", twitter: "@fn_eze", whatsapp: "+234 803 111 2202" } },
   { id: "s4", name: "Dr. S. K. Mohammed", position: "HOD, Sciences", category: "HODs", department: "Sciences", qualification: "PhD Chemistry", years: 18, responsibilities: ["Coordinate science departments", "Laboratory oversight"], photo: staffMohammed, email: "sciences@cstss.mil.ng", socials: { linkedin: "in/sk-mohammed", twitter: "@dr_sk_m", whatsapp: "+234 803 111 2203" } },
