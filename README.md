@@ -110,6 +110,10 @@ scripts/seed.mjs         Loader, official Neo4j driver, env-var credentials only
 
 **Runtime note.** The Bolt protocol needs raw TCP, which the edge runtime this preview is hosted on does not provide, so the deployed demo resolves queries through the in-memory engine with identical semantics. Running on Node (`node server.js` or any Node host) with `COGNODB_*` set uses the live driver against CognoDB.
 
-## Screenshots
+   ## Screenshots
 
-Add `docs/register.png` and `docs/dossier.png` after running the app locally.
+   ### Register — search, exposure board, nominee directors
+   ![Register view](docs/register.png)
+
+   ### Dossier — network canvas, control chains, connected directors
+   ![Dossier view](docs/dossier.png)
