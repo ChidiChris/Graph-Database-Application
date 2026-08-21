@@ -297,7 +297,7 @@ export async function graphStats() {
           count(CASE WHEN n:Company THEN 1 END) AS companies,
           count(CASE WHEN n:Person THEN 1 END) AS people,
           count(CASE WHEN n:Jurisdiction THEN 1 END) AS jurisdictions
-     MATCH ()-[r]->()
+     OPTIONAL MATCH ()-[r]->()
      RETURN nodes, companies, people, jurisdictions, count(r) AS relationships`,
   );
   const r = rows[0]!;
